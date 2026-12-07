@@ -1,0 +1,14 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Harry Potter: Quidditch World Cup",
+  "system": "Xbox",
+  "type": "recomp",
+  "project": "HP: Quidditch World Cup Xbox Recomp",
+  "status": "exploring",
+  "targets": ["Windows", "Linux", "Steam Deck"],
+  "toolchain": "xbe_lifter",
+  "approach": "Static recompilation of the XBE to native code, Vulkan renderer, the game's own DirectSound on a recompiled Xbox APU",
+  "maintainers": [{ "name": "MiddleDucky", "link": "https://github.com/MiddleDucky" }],
+  "tags": ["harry-potter", "ea", "quidditch"],
+  "notes": "Planned: not started yet. No game content included: needs your own disc."
+}
